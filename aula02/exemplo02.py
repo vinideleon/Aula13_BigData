@@ -35,10 +35,16 @@ mediana = np.median(array_custo_total)
 print(f'Média: {media}')
 print(f'Mediana: {mediana}')
 
+# medidas de posição
 # Obtendo Quartis
 q1 = np.quantile(array_custo_total, 0.25)
 q2 = np.quantile(array_custo_total, 0.50) # é igual a mediana 
 q3 = np.quantile(array_custo_total, 0.75)
+
+# np.percentile(array_custo_total, 25)
+# np.percentile(array_custo_total, 50)
+# np.percentile(array_custo_total, 75)
+
 
 print(f'\n\nQuartis: ')
 print(f'Q1: {q1}')
