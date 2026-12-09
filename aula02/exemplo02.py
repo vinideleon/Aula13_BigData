@@ -37,7 +37,7 @@ print(f'Mediana: {mediana}')
 
 # Obtendo Quartis
 q1 = np.quantile(array_custo_total, 0.25)
-q2 = np.quantile(array_custo_total, 0.50)
+q2 = np.quantile(array_custo_total, 0.50) # é igual a mediana 
 q3 = np.quantile(array_custo_total, 0.75)
 
 print(f'\n\nQuartis: ')
